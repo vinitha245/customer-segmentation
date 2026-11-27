@@ -1,0 +1,501 @@
+CustomerID,Age,Gender,Annual_Income_K,Spending_Score,Purchases_Per_Month,Avg_Order_Value,Preferred_Category,City_Tier,Total_Spend
+C1001,51,Female,111.6,10,0.6,2408,Home & Kitchen,Tier 1,17338.0
+C1002,45,Female,131.7,18,0.2,2507,Beauty,Tier 2,6017.0
+C1003,26,Male,30.4,85,4.1,1882,Groceries,Tier 1,92594.0
+C1004,22,Male,19.1,64,4.3,2113,Home & Kitchen,Tier 1,109031.0
+C1005,37,Male,48.6,29,0.8,531,Groceries,Tier 3,5098.0
+C1006,21,Male,53.6,40,0.7,1204,Home & Kitchen,Tier 2,10114.0
+C1007,49,Female,136.9,25,1.0,2383,Home & Kitchen,Tier 1,28596.0
+C1008,24,Female,44.6,71,2.7,1048,Fashion,Tier 2,33955.0
+C1009,43,Male,138.8,85,1.6,7090,Fashion,Tier 1,136128.0
+C1010,25,Male,30.8,54,3.8,1895,Fashion,Tier 1,86412.0
+C1011,54,Male,119.5,19,0.5,1376,Home & Kitchen,Tier 3,8256.0
+C1012,43,Male,91.9,89,3.7,5783,Fashion,Tier 1,256765.0
+C1013,20,Female,26.3,80,4.2,1649,Electronics,Tier 3,83110.0
+C1014,25,Male,43.7,81,3.0,1959,Fashion,Tier 2,70524.0
+C1015,48,Male,66.0,14,1.6,1927,Home & Kitchen,Tier 2,36998.0
+C1016,46,Male,131.7,81,3.0,6123,Home & Kitchen,Tier 3,220428.0
+C1017,36,Female,56.0,36,1.4,755,Fashion,Tier 1,12684.0
+C1018,49,Female,102.0,30,0.5,1939,Electronics,Tier 3,11634.0
+C1019,53,Male,122.7,85,2.7,6900,Electronics,Tier 3,223560.0
+C1020,42,Female,94.8,69,3.1,6251,Fashion,Tier 2,232537.0
+C1021,33,Female,115.3,24,0.6,3205,Home & Kitchen,Tier 1,23076.0
+C1022,29,Male,138.5,26,1.2,1749,Electronics,Tier 1,25186.0
+C1023,44,Male,121.7,35,1.3,2206,Home & Kitchen,Tier 1,34414.0
+C1024,33,Male,34.0,14,1.1,1246,Fashion,Tier 3,16447.0
+C1025,23,Female,33.6,70,3.5,1502,Fashion,Tier 1,63084.0
+C1026,42,Male,107.8,36,0.8,1807,Home & Kitchen,Tier 2,17347.0
+C1027,23,Male,41.2,81,2.9,1753,Electronics,Tier 1,61004.0
+C1028,50,Male,88.1,24,0.6,1157,Fashion,Tier 2,8330.0
+C1029,37,Male,119.6,98,3.2,6653,Electronics,Tier 3,255475.0
+C1030,46,Female,99.3,87,1.8,5990,Electronics,Tier 1,129384.0
+C1031,38,Male,135.8,84,2.9,8174,Electronics,Tier 2,284455.0
+C1032,47,Male,132.7,27,1.0,2382,Home & Kitchen,Tier 2,28584.0
+C1033,36,Female,116.6,75,2.7,6150,Electronics,Tier 3,199260.0
+C1034,36,Female,49.4,29,0.8,1145,Groceries,Tier 3,10992.0
+C1035,58,Male,117.9,24,1.0,1792,Home & Kitchen,Tier 1,21504.0
+C1036,18,Female,38.6,82,2.3,1551,Groceries,Tier 2,42808.0
+C1037,54,Female,114.5,29,0.7,2029,Electronics,Tier 1,17044.0
+C1038,30,Female,31.7,73,2.5,2016,Electronics,Tier 2,60480.0
+C1039,41,Male,51.4,44,1.0,1817,Groceries,Tier 2,21804.0
+C1040,46,Female,109.1,36,1.2,2448,Home & Kitchen,Tier 2,35251.0
+C1041,55,Female,98.7,25,0.7,1721,Home & Kitchen,Tier 3,14456.0
+C1042,30,Female,49.8,32,1.4,935,Groceries,Tier 2,15708.0
+C1043,38,Female,54.7,41,1.3,1424,Groceries,Tier 1,22214.0
+C1044,30,Male,137.0,74,2.3,5252,Groceries,Tier 2,144955.0
+C1045,31,Female,94.8,14,0.7,1606,Electronics,Tier 1,13490.0
+C1046,51,Female,101.8,21,0.8,2698,Home & Kitchen,Tier 1,25901.0
+C1047,40,Male,106.4,23,0.8,2502,Beauty,Tier 2,24019.0
+C1048,26,Male,39.8,37,1.4,1079,Groceries,Tier 1,18127.0
+C1049,29,Male,52.4,17,0.7,1182,Groceries,Tier 1,9929.0
+C1050,26,Female,40.1,81,4.2,2022,Electronics,Tier 1,101909.0
+C1051,44,Male,143.2,85,3.1,5689,Electronics,Tier 3,211631.0
+C1052,40,Male,126.8,85,2.8,6715,Home & Kitchen,Tier 3,225624.0
+C1053,21,Male,40.2,84,3.6,1567,Beauty,Tier 1,67694.0
+C1054,36,Female,47.4,35,1.0,1224,Groceries,Tier 2,14688.0
+C1055,36,Female,35.8,30,1.2,1348,Groceries,Tier 2,19411.0
+C1056,21,Male,22.3,59,2.3,1639,Fashion,Tier 1,45236.0
+C1057,46,Female,128.0,19,1.1,1819,Home & Kitchen,Tier 2,24011.0
+C1058,46,Male,113.6,17,0.7,2815,Home & Kitchen,Tier 1,23646.0
+C1059,22,Male,27.6,74,2.1,2022,Electronics,Tier 3,50954.0
+C1060,36,Male,88.3,31,0.6,2004,Home & Kitchen,Tier 2,14429.0
+C1061,58,Female,120.0,29,0.5,3279,Home & Kitchen,Tier 3,19674.0
+C1062,28,Female,55.4,74,1.7,1691,Fashion,Tier 3,34496.0
+C1063,42,Female,131.4,22,0.2,1653,Home & Kitchen,Tier 3,3967.0
+C1064,33,Male,117.9,20,0.7,1748,Home & Kitchen,Tier 3,14683.0
+C1065,36,Male,26.6,23,0.6,531,Electronics,Tier 3,3823.0
+C1066,52,Male,125.4,29,0.8,2299,Groceries,Tier 1,22070.0
+C1067,37,Female,39.4,17,1.4,939,Groceries,Tier 1,15775.0
+C1068,44,Male,132.3,20,1.3,2471,Groceries,Tier 3,38548.0
+C1069,48,Male,127.4,29,0.8,1795,Home & Kitchen,Tier 1,17232.0
+C1070,40,Female,107.2,74,4.2,6768,Electronics,Tier 3,341107.0
+C1071,42,Male,100.6,37,0.1,1479,Groceries,Tier 2,1775.0
+C1072,41,Male,104.9,29,0.1,1269,Home & Kitchen,Tier 1,1523.0
+C1073,46,Female,108.2,91,3.7,6945,Beauty,Tier 1,308358.0
+C1074,28,Male,33.8,71,3.0,1885,Home & Kitchen,Tier 1,67860.0
+C1075,23,Male,43.0,87,4.0,1814,Home & Kitchen,Tier 2,87072.0
+C1076,37,Male,64.4,36,1.6,846,Fashion,Tier 1,16243.0
+C1077,41,Female,52.2,29,0.2,703,Groceries,Tier 3,1687.0
+C1078,27,Female,33.1,39,1.3,1393,Groceries,Tier 2,21731.0
+C1079,55,Male,119.6,26,0.7,2539,Electronics,Tier 1,21328.0
+C1080,48,Female,120.1,84,3.1,6163,Home & Kitchen,Tier 1,229264.0
+C1081,41,Female,102.2,14,0.8,1586,Electronics,Tier 1,15226.0
+C1082,22,Male,34.6,80,2.4,2053,Groceries,Tier 2,59126.0
+C1083,53,Female,110.2,85,1.3,8176,Electronics,Tier 2,127546.0
+C1084,28,Female,63.3,19,1.5,903,Groceries,Tier 3,16254.0
+C1085,48,Male,130.2,77,1.8,5434,Fashion,Tier 3,117374.0
+C1086,38,Female,118.2,96,3.4,5873,Fashion,Tier 3,239618.0
+C1087,29,Male,51.5,28,1.1,1426,Electronics,Tier 2,18823.0
+C1088,64,Male,106.6,28,1.2,2249,Beauty,Tier 3,32386.0
+C1089,33,Female,45.1,33,0.8,1194,Groceries,Tier 2,11462.0
+C1090,28,Male,50.7,23,0.5,1410,Groceries,Tier 2,8460.0
+C1091,31,Male,49.1,35,0.7,1315,Groceries,Tier 1,11046.0
+C1092,36,Female,31.6,35,1.8,1124,Groceries,Tier 1,24278.0
+C1093,25,Female,36.9,32,1.5,1585,Groceries,Tier 1,28530.0
+C1094,24,Female,42.0,80,3.7,1824,Groceries,Tier 2,80986.0
+C1095,35,Female,53.4,28,1.7,1172,Groceries,Tier 1,23909.0
+C1096,22,Female,25.4,82,2.8,1804,Fashion,Tier 2,60614.0
+C1097,48,Female,133.4,79,1.9,5719,Fashion,Tier 2,130393.0
+C1098,27,Male,30.8,74,2.8,2077,Groceries,Tier 3,69787.0
+C1099,44,Male,141.1,80,2.1,6044,Electronics,Tier 2,152309.0
+C1100,24,Female,37.2,67,2.8,2303,Beauty,Tier 1,77381.0
+C1101,55,Female,140.2,84,1.7,6690,Home & Kitchen,Tier 1,136476.0
+C1102,35,Male,17.5,29,0.9,854,Groceries,Tier 1,9223.0
+C1103,35,Male,43.5,33,0.9,905,Fashion,Tier 3,9774.0
+C1104,25,Female,34.0,61,3.9,1588,Beauty,Tier 2,74318.0
+C1105,38,Male,54.7,21,1.2,1068,Fashion,Tier 3,15379.0
+C1106,25,Male,15.7,67,3.0,1425,Groceries,Tier 2,51300.0
+C1107,47,Male,113.1,39,1.6,1368,Beauty,Tier 1,26266.0
+C1108,45,Female,135.8,70,1.7,4666,Home & Kitchen,Tier 2,95186.0
+C1109,50,Female,124.3,81,3.6,6287,Electronics,Tier 2,271598.0
+C1110,24,Male,32.6,68,4.8,2425,Fashion,Tier 3,139680.0
+C1111,56,Male,99.9,26,1.0,1295,Electronics,Tier 1,15540.0
+C1112,34,Female,32.3,24,0.7,1370,Groceries,Tier 2,11508.0
+C1113,32,Female,38.9,23,2.1,1021,Fashion,Tier 1,25729.0
+C1114,31,Female,58.4,32,0.5,633,Groceries,Tier 3,3798.0
+C1115,43,Male,122.0,18,1.0,2476,Home & Kitchen,Tier 2,29712.0
+C1116,61,Male,116.2,75,2.9,6895,Beauty,Tier 3,239946.0
+C1117,39,Female,44.6,17,1.4,989,Home & Kitchen,Tier 1,16615.0
+C1118,20,Male,37.5,85,4.8,2820,Fashion,Tier 2,162432.0
+C1119,24,Male,48.8,64,3.9,1685,Groceries,Tier 1,78858.0
+C1120,36,Male,64.7,28,2.2,1032,Home & Kitchen,Tier 1,27245.0
+C1121,39,Male,55.8,27,1.2,1027,Groceries,Tier 3,14789.0
+C1122,27,Male,39.7,93,4.1,1954,Beauty,Tier 2,96137.0
+C1123,48,Male,119.8,70,2.4,6829,Electronics,Tier 3,196675.0
+C1124,49,Male,102.2,22,0.9,2623,Home & Kitchen,Tier 1,28328.0
+C1125,47,Female,92.4,83,3.1,6837,Fashion,Tier 3,254336.0
+C1126,51,Female,135.8,30,1.0,2824,Beauty,Tier 3,33888.0
+C1127,28,Female,43.3,20,0.5,1085,Groceries,Tier 1,6510.0
+C1128,44,Female,127.6,24,0.6,2044,Home & Kitchen,Tier 1,14717.0
+C1129,22,Female,21.8,66,2.9,1618,Fashion,Tier 3,56306.0
+C1130,25,Female,47.9,59,2.7,2007,Electronics,Tier 2,65027.0
+C1131,35,Female,53.2,23,1.4,645,Groceries,Tier 2,10836.0
+C1132,24,Male,33.0,86,1.4,1511,Electronics,Tier 1,25385.0
+C1133,34,Male,50.9,30,0.7,1022,Groceries,Tier 1,8585.0
+C1134,25,Female,30.4,89,2.7,1577,Beauty,Tier 3,51095.0
+C1135,45,Male,108.2,46,1.0,1968,Home & Kitchen,Tier 1,23616.0
+C1136,47,Female,133.1,41,0.6,2192,Electronics,Tier 1,15782.0
+C1137,27,Male,49.9,18,1.0,1015,Groceries,Tier 3,12180.0
+C1138,35,Male,44.8,25,0.4,947,Beauty,Tier 2,4546.0
+C1139,42,Female,124.0,22,1.0,1878,Home & Kitchen,Tier 1,22536.0
+C1140,50,Male,126.6,76,2.4,5149,Home & Kitchen,Tier 2,148291.0
+C1141,47,Female,110.5,81,3.3,5998,Beauty,Tier 3,237521.0
+C1142,23,Male,26.3,76,2.6,1362,Groceries,Tier 3,42494.0
+C1143,45,Female,120.7,81,2.6,6307,Fashion,Tier 1,196778.0
+C1144,42,Male,101.4,16,0.7,1592,Groceries,Tier 1,13373.0
+C1145,43,Female,85.2,71,0.7,6289,Home & Kitchen,Tier 2,52828.0
+C1146,57,Female,125.6,25,0.6,1983,Beauty,Tier 3,14278.0
+C1147,37,Male,95.5,70,1.4,6599,Electronics,Tier 2,110863.0
+C1148,21,Male,27.7,83,3.0,2027,Electronics,Tier 1,72972.0
+C1149,30,Female,33.2,66,3.3,1423,Fashion,Tier 2,56351.0
+C1150,20,Female,24.8,79,4.5,1856,Beauty,Tier 2,100224.0
+C1151,25,Male,27.8,74,4.2,1675,Groceries,Tier 2,84420.0
+C1152,24,Male,36.3,87,2.5,1917,Home & Kitchen,Tier 2,57510.0
+C1153,40,Male,116.4,18,0.4,2317,Electronics,Tier 3,11122.0
+C1154,28,Male,14.5,75,3.3,1904,Electronics,Tier 2,75398.0
+C1155,35,Male,117.3,10,0.7,2843,Groceries,Tier 1,23881.0
+C1156,56,Male,114.1,15,0.6,1691,Electronics,Tier 1,12175.0
+C1157,42,Male,121.7,66,2.9,6499,Home & Kitchen,Tier 3,226165.0
+C1158,47,Male,116.1,91,1.1,4687,Electronics,Tier 3,61868.0
+C1159,26,Female,25.9,67,3.6,1820,Electronics,Tier 3,78624.0
+C1160,50,Female,123.1,29,0.7,3261,Electronics,Tier 3,27392.0
+C1161,47,Male,115.3,65,3.1,7600,Home & Kitchen,Tier 1,282720.0
+C1162,54,Male,102.7,38,0.5,1858,Groceries,Tier 1,11148.0
+C1163,53,Female,99.3,18,0.8,3063,Electronics,Tier 1,29405.0
+C1164,50,Male,129.6,26,1.0,2070,Groceries,Tier 1,24840.0
+C1165,22,Male,53.6,31,1.3,1214,Fashion,Tier 1,18938.0
+C1166,40,Female,100.5,18,1.6,2228,Fashion,Tier 1,42778.0
+C1167,27,Female,37.3,74,3.5,774,Beauty,Tier 2,32508.0
+C1168,25,Female,21.5,82,2.4,1882,Groceries,Tier 3,54202.0
+C1169,30,Female,33.9,30,1.0,1383,Groceries,Tier 1,16596.0
+C1170,42,Female,150.4,21,0.5,2417,Fashion,Tier 3,14502.0
+C1171,24,Male,40.2,59,3.2,1505,Fashion,Tier 1,57792.0
+C1172,18,Female,34.9,69,2.9,1771,Fashion,Tier 1,61631.0
+C1173,35,Female,44.1,24,0.7,737,Home & Kitchen,Tier 2,6191.0
+C1174,24,Male,33.6,75,3.1,1871,Fashion,Tier 2,69601.0
+C1175,48,Female,123.2,84,3.6,7603,Fashion,Tier 2,328450.0
+C1176,53,Female,113.3,84,2.2,6521,Electronics,Tier 2,172154.0
+C1177,53,Female,101.0,71,2.3,6878,Electronics,Tier 3,189833.0
+C1178,24,Female,34.3,85,3.5,2034,Fashion,Tier 3,85428.0
+C1179,52,Female,123.5,91,1.0,7931,Groceries,Tier 1,95172.0
+C1180,25,Male,54.1,81,3.5,1742,Fashion,Tier 2,73164.0
+C1181,46,Female,140.4,26,0.8,1870,Beauty,Tier 2,17952.0
+C1182,37,Female,38.3,30,0.8,942,Groceries,Tier 2,9043.0
+C1183,35,Male,127.5,31,1.1,1430,Beauty,Tier 1,18876.0
+C1184,23,Male,35.6,78,3.6,2208,Beauty,Tier 1,95386.0
+C1185,53,Male,129.0,19,0.2,1933,Electronics,Tier 3,4639.0
+C1186,40,Male,92.9,17,1.1,2449,Fashion,Tier 1,32327.0
+C1187,25,Male,33.5,80,3.5,2262,Fashion,Tier 2,95004.0
+C1188,21,Male,30.5,74,3.2,1691,Fashion,Tier 2,64934.0
+C1189,25,Female,34.2,74,3.1,1209,Electronics,Tier 3,44975.0
+C1190,25,Male,39.6,22,1.2,1192,Groceries,Tier 3,17165.0
+C1191,46,Female,107.4,81,1.5,6622,Home & Kitchen,Tier 1,119196.0
+C1192,38,Female,121.3,72,2.1,5933,Fashion,Tier 2,149512.0
+C1193,34,Male,45.5,36,1.4,1373,Fashion,Tier 2,23066.0
+C1194,45,Female,82.1,23,1.1,1715,Electronics,Tier 1,22638.0
+C1195,42,Female,113.5,72,1.3,6395,Fashion,Tier 3,99762.0
+C1196,45,Female,116.1,25,0.9,2720,Home & Kitchen,Tier 1,29376.0
+C1197,44,Female,88.5,82,3.5,5522,Fashion,Tier 3,231924.0
+C1198,51,Male,118.7,32,0.8,2396,Groceries,Tier 2,23002.0
+C1199,44,Female,101.8,83,2.2,6024,Electronics,Tier 1,159034.0
+C1200,35,Female,55.9,34,1.1,1071,Groceries,Tier 2,14137.0
+C1201,41,Male,123.0,33,1.0,2247,Home & Kitchen,Tier 1,26964.0
+C1202,30,Male,45.6,27,0.9,1246,Home & Kitchen,Tier 2,13457.0
+C1203,53,Female,138.0,36,0.9,2223,Beauty,Tier 1,24008.0
+C1204,48,Female,127.1,69,2.1,5976,Home & Kitchen,Tier 2,150595.0
+C1205,29,Female,26.2,83,3.5,1496,Fashion,Tier 2,62832.0
+C1206,30,Male,56.1,27,0.8,1394,Electronics,Tier 2,13382.0
+C1207,48,Male,102.0,73,3.4,6129,Fashion,Tier 2,250063.0
+C1208,23,Male,28.1,79,2.7,1742,Fashion,Tier 2,56441.0
+C1209,32,Female,124.6,88,1.5,5905,Fashion,Tier 3,106290.0
+C1210,37,Male,33.4,21,1.1,1391,Groceries,Tier 1,18361.0
+C1211,43,Female,127.0,93,2.7,5680,Fashion,Tier 1,184032.0
+C1212,23,Female,27.4,74,3.9,1195,Fashion,Tier 1,55926.0
+C1213,44,Male,32.3,29,1.1,879,Home & Kitchen,Tier 1,11603.0
+C1214,50,Female,148.1,74,2.4,7173,Electronics,Tier 1,206582.0
+C1215,22,Male,42.9,88,4.3,1985,Fashion,Tier 1,102426.0
+C1216,42,Female,80.8,82,2.6,7441,Electronics,Tier 2,232159.0
+C1217,18,Female,20.1,78,3.2,1759,Groceries,Tier 2,67546.0
+C1218,27,Female,22.2,66,1.9,1522,Fashion,Tier 3,34702.0
+C1219,25,Female,47.5,67,2.9,1536,Electronics,Tier 1,53453.0
+C1220,26,Male,33.5,66,2.3,1478,Fashion,Tier 1,40793.0
+C1221,24,Female,28.5,74,2.7,1751,Beauty,Tier 3,56732.0
+C1222,20,Female,36.4,79,4.3,2092,Electronics,Tier 2,107947.0
+C1223,24,Female,36.8,30,0.5,1065,Groceries,Tier 2,6390.0
+C1224,24,Female,26.7,84,4.0,1117,Groceries,Tier 3,53616.0
+C1225,46,Male,118.3,34,0.4,1704,Groceries,Tier 1,8179.0
+C1226,23,Male,34.4,94,3.9,1804,Beauty,Tier 3,84427.0
+C1227,37,Female,133.5,47,0.9,2492,Beauty,Tier 2,26914.0
+C1228,42,Male,43.0,32,0.5,966,Home & Kitchen,Tier 1,5796.0
+C1229,35,Female,41.2,52,0.8,929,Fashion,Tier 1,8918.0
+C1230,36,Female,30.5,25,1.6,777,Groceries,Tier 3,14918.0
+C1231,32,Female,50.5,34,1.3,907,Groceries,Tier 3,14149.0
+C1232,28,Female,27.2,70,4.3,1733,Fashion,Tier 1,89423.0
+C1233,34,Male,125.7,33,0.8,1220,Electronics,Tier 2,11712.0
+C1234,48,Male,107.4,35,0.6,2530,Home & Kitchen,Tier 1,18216.0
+C1235,30,Female,34.7,28,1.1,952,Groceries,Tier 1,12566.0
+C1236,20,Female,31.2,80,3.2,1698,Fashion,Tier 2,65203.0
+C1237,45,Female,140.4,79,2.8,5610,Electronics,Tier 2,188496.0
+C1238,39,Female,99.0,25,0.9,1272,Home & Kitchen,Tier 1,13738.0
+C1239,26,Male,50.8,35,0.6,1022,Groceries,Tier 3,7358.0
+C1240,40,Female,72.3,70,1.3,4475,Electronics,Tier 3,69810.0
+C1241,38,Male,150.3,77,3.3,6561,Beauty,Tier 3,259816.0
+C1242,47,Female,130.4,82,2.8,6267,Electronics,Tier 1,210571.0
+C1243,38,Female,156.2,74,3.1,4981,Groceries,Tier 3,185293.0
+C1244,48,Female,94.6,91,2.4,6316,Electronics,Tier 2,181901.0
+C1245,18,Male,38.8,25,0.6,1150,Groceries,Tier 1,8280.0
+C1246,25,Male,46.6,44,0.9,1234,Home & Kitchen,Tier 3,13327.0
+C1247,41,Male,145.8,83,2.5,6889,Electronics,Tier 3,206670.0
+C1248,43,Male,130.9,17,0.9,2661,Fashion,Tier 2,28739.0
+C1249,36,Female,51.9,17,0.6,883,Groceries,Tier 1,6358.0
+C1250,33,Male,51.6,23,1.0,1006,Fashion,Tier 1,12072.0
+C1251,57,Male,99.1,32,0.8,2370,Fashion,Tier 3,22752.0
+C1252,40,Female,128.7,16,1.1,2793,Home & Kitchen,Tier 3,36868.0
+C1253,26,Male,32.6,78,2.6,2146,Groceries,Tier 3,66955.0
+C1254,54,Male,138.1,79,3.1,8240,Electronics,Tier 2,306528.0
+C1255,39,Female,52.7,15,0.9,1150,Fashion,Tier 3,12420.0
+C1256,26,Male,47.0,22,0.8,1085,Home & Kitchen,Tier 2,10416.0
+C1257,27,Male,41.6,30,0.6,1199,Home & Kitchen,Tier 3,8633.0
+C1258,30,Male,40.8,31,1.4,930,Groceries,Tier 3,15624.0
+C1259,53,Male,156.7,21,0.6,2584,Fashion,Tier 1,18605.0
+C1260,32,Male,131.1,88,2.4,4267,Home & Kitchen,Tier 2,122890.0
+C1261,38,Male,47.1,15,1.3,1480,Electronics,Tier 2,23088.0
+C1262,41,Female,126.1,36,0.6,2443,Home & Kitchen,Tier 2,17590.0
+C1263,42,Female,124.7,90,2.5,5977,Electronics,Tier 2,179310.0
+C1264,31,Female,58.8,45,1.3,743,Home & Kitchen,Tier 1,11591.0
+C1265,34,Male,123.7,72,2.3,6627,Fashion,Tier 2,182905.0
+C1266,20,Male,20.1,78,3.9,2429,Groceries,Tier 3,113677.0
+C1267,31,Female,40.4,12,1.4,1019,Home & Kitchen,Tier 1,17119.0
+C1268,22,Female,36.1,84,3.4,1986,Fashion,Tier 1,81029.0
+C1269,35,Male,95.1,77,1.7,6869,Home & Kitchen,Tier 1,140128.0
+C1270,36,Female,31.9,35,0.1,1033,Groceries,Tier 3,1240.0
+C1271,37,Female,43.5,30,0.7,842,Electronics,Tier 1,7073.0
+C1272,49,Male,128.5,78,3.3,7427,Beauty,Tier 1,294109.0
+C1273,42,Female,105.1,15,0.4,1286,Fashion,Tier 2,6173.0
+C1274,35,Male,106.3,83,2.9,6876,Fashion,Tier 2,239285.0
+C1275,40,Male,117.1,24,0.3,1464,Fashion,Tier 3,5270.0
+C1276,20,Female,30.9,91,3.7,1555,Fashion,Tier 2,69042.0
+C1277,29,Female,32.3,95,3.2,2414,Beauty,Tier 1,92698.0
+C1278,45,Male,113.2,37,0.7,980,Home & Kitchen,Tier 2,8232.0
+C1279,43,Male,126.1,81,1.6,5364,Electronics,Tier 2,102989.0
+C1280,25,Female,38.0,89,4.1,1754,Fashion,Tier 2,86297.0
+C1281,49,Female,119.3,95,2.3,7399,Electronics,Tier 1,204212.0
+C1282,21,Male,36.9,92,2.2,1887,Groceries,Tier 2,49817.0
+C1283,24,Female,38.7,39,1.1,1009,Home & Kitchen,Tier 1,13319.0
+C1284,24,Female,30.0,82,2.8,1656,Fashion,Tier 3,55642.0
+C1285,18,Female,32.3,79,3.7,2049,Electronics,Tier 2,90976.0
+C1286,22,Female,28.0,77,1.8,1287,Fashion,Tier 2,27799.0
+C1287,24,Male,41.2,85,1.9,1013,Fashion,Tier 2,23096.0
+C1288,34,Male,49.9,33,0.7,695,Groceries,Tier 2,5838.0
+C1289,34,Female,42.1,30,1.1,1231,Beauty,Tier 1,16249.0
+C1290,42,Male,115.7,69,2.9,4916,Beauty,Tier 3,171077.0
+C1291,22,Female,42.3,66,3.2,1631,Fashion,Tier 2,62630.0
+C1292,44,Female,158.3,28,0.5,1853,Home & Kitchen,Tier 3,11118.0
+C1293,22,Male,59.2,26,0.7,1593,Groceries,Tier 1,13381.0
+C1294,20,Male,23.1,56,2.7,2062,Beauty,Tier 3,66809.0
+C1295,35,Female,49.7,17,1.4,1000,Groceries,Tier 2,16800.0
+C1296,37,Male,44.6,35,0.7,926,Groceries,Tier 3,7778.0
+C1297,26,Male,40.6,25,0.7,1005,Groceries,Tier 3,8442.0
+C1298,21,Female,33.8,76,3.5,2150,Fashion,Tier 2,90300.0
+C1299,35,Male,31.8,16,1.0,1568,Groceries,Tier 1,18816.0
+C1300,42,Male,124.4,24,0.4,1722,Groceries,Tier 1,8266.0
+C1301,29,Male,58.2,67,2.9,1920,Beauty,Tier 1,66816.0
+C1302,24,Male,30.6,82,4.0,1854,Fashion,Tier 2,88992.0
+C1303,21,Male,37.8,74,3.0,1865,Fashion,Tier 3,67140.0
+C1304,33,Female,48.2,22,0.9,917,Home & Kitchen,Tier 3,9904.0
+C1305,34,Female,122.1,34,1.3,1987,Home & Kitchen,Tier 1,30997.0
+C1306,37,Male,132.1,75,2.2,6782,Electronics,Tier 2,179045.0
+C1307,31,Female,30.2,42,0.8,1510,Home & Kitchen,Tier 2,14496.0
+C1308,21,Female,37.5,88,3.7,998,Fashion,Tier 3,44311.0
+C1309,51,Female,77.0,18,0.9,2103,Home & Kitchen,Tier 1,22712.0
+C1310,43,Male,126.8,70,3.4,5816,Home & Kitchen,Tier 1,237293.0
+C1311,40,Male,122.6,81,2.8,7476,Home & Kitchen,Tier 2,251194.0
+C1312,29,Female,38.8,37,1.4,1053,Groceries,Tier 1,17690.0
+C1313,43,Female,122.0,29,0.6,2595,Home & Kitchen,Tier 1,18684.0
+C1314,22,Female,25.5,69,2.6,2545,Beauty,Tier 3,79404.0
+C1315,42,Female,131.9,76,2.8,6231,Electronics,Tier 2,209362.0
+C1316,49,Female,107.1,40,0.8,2846,Electronics,Tier 3,27322.0
+C1317,48,Male,122.1,84,3.1,5771,Electronics,Tier 2,214681.0
+C1318,42,Female,131.2,84,2.8,6869,Fashion,Tier 2,230798.0
+C1319,27,Female,36.8,74,4.1,1950,Fashion,Tier 3,95940.0
+C1320,52,Male,137.3,69,3.2,6864,Electronics,Tier 3,263578.0
+C1321,52,Female,116.9,64,3.0,7000,Fashion,Tier 2,252000.0
+C1322,47,Male,133.8,82,2.7,7241,Electronics,Tier 2,234608.0
+C1323,49,Female,122.8,16,0.3,2991,Electronics,Tier 1,10768.0
+C1324,21,Male,23.5,77,3.3,1557,Fashion,Tier 2,61657.0
+C1325,31,Female,126.2,91,2.5,6995,Electronics,Tier 2,209850.0
+C1326,31,Male,29.6,16,0.8,1098,Beauty,Tier 3,10541.0
+C1327,39,Female,40.8,24,1.5,1008,Home & Kitchen,Tier 1,18144.0
+C1328,31,Female,52.7,30,0.4,705,Groceries,Tier 3,3384.0
+C1329,36,Male,108.1,97,3.4,6588,Home & Kitchen,Tier 2,268790.0
+C1330,62,Male,88.0,84,2.1,7020,Home & Kitchen,Tier 3,176904.0
+C1331,27,Male,45.6,77,4.3,1832,Fashion,Tier 2,94531.0
+C1332,29,Female,46.0,27,1.8,1695,Groceries,Tier 2,36612.0
+C1333,36,Male,42.7,28,1.2,1057,Groceries,Tier 3,15221.0
+C1334,55,Male,133.6,33,0.6,2117,Home & Kitchen,Tier 1,15242.0
+C1335,36,Female,96.3,14,1.5,1969,Home & Kitchen,Tier 2,35442.0
+C1336,46,Female,106.8,89,2.5,6272,Beauty,Tier 3,188160.0
+C1337,23,Male,44.0,57,2.0,1477,Fashion,Tier 1,35448.0
+C1338,25,Female,60.4,85,2.6,2139,Fashion,Tier 1,66737.0
+C1339,44,Female,115.9,14,0.8,2227,Fashion,Tier 1,21379.0
+C1340,18,Female,34.9,76,3.1,1790,Beauty,Tier 3,66588.0
+C1341,42,Male,104.9,22,0.6,1933,Electronics,Tier 1,13918.0
+C1342,42,Male,119.1,81,2.0,7096,Home & Kitchen,Tier 1,170304.0
+C1343,41,Male,45.9,15,0.3,1177,Home & Kitchen,Tier 1,4237.0
+C1344,24,Male,41.6,74,3.6,1707,Electronics,Tier 2,73742.0
+C1345,28,Male,113.7,72,3.2,5892,Electronics,Tier 3,226253.0
+C1346,49,Male,130.9,23,0.8,2486,Home & Kitchen,Tier 1,23866.0
+C1347,53,Male,117.4,84,4.2,7865,Fashion,Tier 1,396396.0
+C1348,31,Female,116.6,80,4.1,5189,Electronics,Tier 1,255299.0
+C1349,42,Male,119.7,44,0.4,1251,Groceries,Tier 1,6005.0
+C1350,47,Female,154.4,85,2.3,6044,Electronics,Tier 2,166814.0
+C1351,38,Male,59.2,38,0.6,829,Fashion,Tier 2,5969.0
+C1352,18,Male,35.7,72,2.2,2389,Groceries,Tier 1,63070.0
+C1353,45,Male,116.3,70,3.0,4327,Electronics,Tier 2,155772.0
+C1354,36,Male,115.4,76,3.2,6531,Home & Kitchen,Tier 1,250790.0
+C1355,46,Male,115.1,34,1.3,2035,Home & Kitchen,Tier 3,31746.0
+C1356,33,Male,111.6,39,0.7,1300,Electronics,Tier 1,10920.0
+C1357,24,Male,119.8,24,0.8,2553,Groceries,Tier 1,24509.0
+C1358,27,Female,32.3,88,3.5,1754,Fashion,Tier 1,73668.0
+C1359,21,Female,27.7,76,4.1,1714,Fashion,Tier 1,84329.0
+C1360,42,Male,66.8,72,3.4,5902,Electronics,Tier 2,240802.0
+C1361,39,Female,137.5,87,2.7,5814,Beauty,Tier 3,188374.0
+C1362,51,Male,131.1,86,3.0,5512,Home & Kitchen,Tier 3,198432.0
+C1363,46,Male,116.2,85,1.1,6461,Electronics,Tier 1,85285.0
+C1364,39,Female,115.3,76,3.6,6352,Electronics,Tier 3,274406.0
+C1365,48,Male,127.9,25,0.6,2205,Groceries,Tier 2,15876.0
+C1366,40,Female,43.8,21,0.8,1160,Fashion,Tier 1,11136.0
+C1367,26,Male,31.6,79,3.7,1692,Fashion,Tier 1,75125.0
+C1368,46,Male,97.2,34,1.1,1568,Beauty,Tier 2,20698.0
+C1369,20,Male,34.9,76,2.2,1253,Groceries,Tier 3,33079.0
+C1370,38,Male,103.1,76,1.8,6646,Fashion,Tier 1,143554.0
+C1371,46,Male,138.3,68,2.6,6746,Home & Kitchen,Tier 1,210475.0
+C1372,21,Female,32.1,85,4.6,1316,Electronics,Tier 2,72643.0
+C1373,50,Female,105.1,12,0.5,2173,Home & Kitchen,Tier 3,13038.0
+C1374,28,Male,60.8,29,1.1,998,Fashion,Tier 2,13174.0
+C1375,51,Male,86.6,28,1.3,2089,Home & Kitchen,Tier 3,32588.0
+C1376,24,Female,29.2,80,3.1,2533,Fashion,Tier 1,94228.0
+C1377,34,Female,53.5,36,1.2,1204,Fashion,Tier 2,17338.0
+C1378,23,Female,26.7,62,2.8,1781,Groceries,Tier 1,59842.0
+C1379,43,Male,52.7,24,1.5,878,Groceries,Tier 1,15804.0
+C1380,39,Female,115.6,8,0.9,2581,Beauty,Tier 2,27875.0
+C1381,20,Female,25.0,70,3.1,1917,Home & Kitchen,Tier 1,71312.0
+C1382,46,Female,123.2,77,2.6,5940,Electronics,Tier 2,185328.0
+C1383,24,Male,27.8,79,2.0,2268,Fashion,Tier 3,54432.0
+C1384,41,Female,110.7,23,0.5,2443,Fashion,Tier 1,14658.0
+C1385,24,Female,64.7,20,1.2,894,Groceries,Tier 1,12874.0
+C1386,52,Female,135.1,93,2.4,5463,Groceries,Tier 1,157334.0
+C1387,30,Female,25.8,19,1.4,467,Groceries,Tier 2,7846.0
+C1388,21,Male,38.0,69,3.9,1783,Fashion,Tier 3,83444.0
+C1389,24,Female,23.7,57,3.2,1635,Electronics,Tier 3,62784.0
+C1390,41,Male,118.4,16,1.2,1599,Electronics,Tier 3,23026.0
+C1391,38,Male,118.2,12,1.0,2712,Home & Kitchen,Tier 2,32544.0
+C1392,30,Female,61.7,34,1.0,441,Groceries,Tier 1,5292.0
+C1393,43,Male,101.2,35,0.3,3002,Home & Kitchen,Tier 3,10807.0
+C1394,48,Male,114.4,24,0.8,2254,Home & Kitchen,Tier 1,21638.0
+C1395,43,Female,89.1,25,1.2,1601,Beauty,Tier 1,23054.0
+C1396,39,Male,96.4,21,0.7,1878,Home & Kitchen,Tier 2,15775.0
+C1397,50,Female,88.8,88,2.3,6839,Beauty,Tier 1,188756.0
+C1398,43,Male,116.7,79,3.8,6411,Electronics,Tier 3,292342.0
+C1399,27,Male,42.2,32,1.1,1664,Groceries,Tier 1,21965.0
+C1400,46,Female,125.8,5,1.2,1609,Home & Kitchen,Tier 2,23170.0
+C1401,52,Female,144.6,75,4.2,7396,Electronics,Tier 3,372758.0
+C1402,25,Male,38.1,83,3.4,2512,Beauty,Tier 2,102490.0
+C1403,34,Female,101.8,34,0.9,1243,Electronics,Tier 3,13424.0
+C1404,33,Female,124.9,81,2.7,6084,Beauty,Tier 3,197122.0
+C1405,47,Male,31.1,43,1.0,1342,Groceries,Tier 1,16104.0
+C1406,23,Female,39.9,62,3.3,1663,Fashion,Tier 1,65855.0
+C1407,45,Female,76.1,74,3.1,7592,Beauty,Tier 2,282422.0
+C1408,51,Male,108.4,81,1.8,6910,Home & Kitchen,Tier 1,149256.0
+C1409,37,Male,38.3,28,0.7,725,Groceries,Tier 2,6090.0
+C1410,44,Female,102.4,22,0.9,1816,Electronics,Tier 3,19613.0
+C1411,44,Male,117.0,24,1.1,1777,Groceries,Tier 1,23456.0
+C1412,37,Female,146.0,77,1.4,5559,Electronics,Tier 1,93391.0
+C1413,45,Male,125.9,75,2.6,7013,Electronics,Tier 3,218806.0
+C1414,20,Female,40.7,80,2.7,2308,Beauty,Tier 1,74779.0
+C1415,38,Female,75.9,34,1.2,1311,Groceries,Tier 2,18878.0
+C1416,41,Male,132.6,82,2.6,7826,Groceries,Tier 1,244171.0
+C1417,46,Female,105.6,27,0.4,2110,Home & Kitchen,Tier 2,10128.0
+C1418,33,Female,43.3,39,1.2,1320,Groceries,Tier 2,19008.0
+C1419,50,Male,96.5,26,1.2,2589,Home & Kitchen,Tier 2,37282.0
+C1420,25,Male,25.8,77,4.0,2103,Fashion,Tier 2,100944.0
+C1421,48,Female,118.1,78,3.6,6397,Groceries,Tier 2,276350.0
+C1422,31,Female,118.5,37,1.0,2285,Groceries,Tier 1,27420.0
+C1423,36,Female,52.3,40,0.7,1062,Groceries,Tier 3,8921.0
+C1424,24,Male,45.8,78,3.4,1417,Fashion,Tier 3,57814.0
+C1425,44,Female,120.1,95,1.0,4699,Electronics,Tier 3,56388.0
+C1426,53,Male,110.5,20,1.4,1676,Fashion,Tier 2,28157.0
+C1427,35,Female,64.4,44,1.7,794,Fashion,Tier 2,16198.0
+C1428,52,Female,108.5,87,2.2,6723,Beauty,Tier 1,177487.0
+C1429,45,Female,154.3,36,0.5,2524,Electronics,Tier 1,15144.0
+C1430,19,Female,48.2,93,3.1,1666,Fashion,Tier 3,61975.0
+C1431,55,Female,126.4,89,2.1,5732,Home & Kitchen,Tier 2,144446.0
+C1432,27,Female,25.9,78,5.3,1878,Beauty,Tier 3,119441.0
+C1433,19,Male,35.6,73,3.4,1808,Fashion,Tier 2,73766.0
+C1434,40,Female,115.2,25,0.8,1875,Groceries,Tier 2,18000.0
+C1435,32,Male,143.0,31,1.1,2684,Home & Kitchen,Tier 2,35429.0
+C1436,23,Female,30.4,80,2.8,1580,Beauty,Tier 1,53088.0
+C1437,56,Male,129.7,37,0.9,2653,Electronics,Tier 1,28652.0
+C1438,67,Female,103.0,20,0.7,1955,Electronics,Tier 2,16422.0
+C1439,28,Male,27.8,83,2.9,1798,Electronics,Tier 1,62570.0
+C1440,26,Male,40.9,76,2.7,1992,Fashion,Tier 1,64541.0
+C1441,24,Male,44.4,84,4.7,2056,Beauty,Tier 1,115958.0
+C1442,41,Male,122.5,26,1.1,2266,Groceries,Tier 3,29911.0
+C1443,23,Female,31.6,74,3.6,1928,Fashion,Tier 2,83290.0
+C1444,32,Male,55.6,21,2.1,1213,Groceries,Tier 1,30568.0
+C1445,21,Male,28.4,79,3.9,1804,Beauty,Tier 2,84427.0
+C1446,20,Male,32.7,43,1.2,871,Groceries,Tier 1,12542.0
+C1447,32,Male,48.0,34,1.1,981,Groceries,Tier 1,12949.0
+C1448,29,Female,36.2,39,1.0,1707,Groceries,Tier 3,20484.0
+C1449,24,Female,36.8,100,4.7,1501,Fashion,Tier 3,84656.0
+C1450,25,Female,22.7,81,3.3,1748,Fashion,Tier 3,69221.0
+C1451,26,Female,55.2,34,0.5,1462,Groceries,Tier 2,8772.0
+C1452,24,Female,37.2,78,3.5,1949,Fashion,Tier 3,81858.0
+C1453,41,Male,26.0,42,1.4,636,Groceries,Tier 1,10685.0
+C1454,43,Male,113.1,84,2.4,6462,Beauty,Tier 2,186106.0
+C1455,43,Female,127.7,23,0.7,2252,Home & Kitchen,Tier 2,18917.0
+C1456,40,Male,133.9,88,2.5,6147,Electronics,Tier 2,184410.0
+C1457,48,Female,120.2,34,1.4,2985,Home & Kitchen,Tier 2,50148.0
+C1458,36,Female,37.2,57,0.6,723,Groceries,Tier 3,5206.0
+C1459,23,Female,28.2,85,3.8,1823,Beauty,Tier 2,83129.0
+C1460,43,Male,116.4,47,1.1,2725,Electronics,Tier 2,35970.0
+C1461,21,Female,42.5,81,3.1,1786,Fashion,Tier 1,66439.0
+C1462,67,Female,138.7,33,0.6,1758,Beauty,Tier 1,12658.0
+C1463,46,Male,110.6,31,0.2,1941,Home & Kitchen,Tier 3,4658.0
+C1464,23,Female,31.2,72,3.0,2323,Groceries,Tier 2,83628.0
+C1465,36,Female,46.4,25,0.6,1180,Groceries,Tier 2,8496.0
+C1466,39,Male,127.9,72,2.5,6599,Fashion,Tier 2,197970.0
+C1467,20,Female,39.6,82,2.0,2045,Fashion,Tier 2,49080.0
+C1468,42,Male,112.5,35,1.4,1792,Home & Kitchen,Tier 3,30106.0
+C1469,43,Female,117.3,77,2.3,6464,Electronics,Tier 2,178406.0
+C1470,51,Male,142.8,70,2.4,7722,Electronics,Tier 3,222394.0
+C1471,18,Female,30.7,99,3.5,1604,Groceries,Tier 1,67368.0
+C1472,26,Male,39.4,98,3.0,1099,Groceries,Tier 1,39564.0
+C1473,41,Female,38.2,48,1.0,1408,Groceries,Tier 3,16896.0
+C1474,25,Male,55.5,25,0.6,1169,Fashion,Tier 3,8417.0
+C1475,37,Female,113.5,79,1.5,5613,Home & Kitchen,Tier 2,101034.0
+C1476,58,Male,89.0,30,1.4,1972,Home & Kitchen,Tier 2,33130.0
+C1477,32,Male,47.3,44,1.2,1318,Groceries,Tier 1,18979.0
+C1478,33,Female,42.6,19,0.6,1015,Groceries,Tier 1,7308.0
+C1479,25,Male,68.3,37,0.9,1475,Groceries,Tier 3,15930.0
+C1480,44,Female,92.1,21,0.8,2000,Groceries,Tier 1,19200.0
+C1481,29,Male,110.7,20,0.2,2427,Groceries,Tier 3,5825.0
+C1482,42,Male,97.5,13,1.5,2336,Home & Kitchen,Tier 1,42048.0
+C1483,35,Male,124.1,89,2.8,5070,Electronics,Tier 1,170352.0
+C1484,53,Male,102.1,10,1.4,2328,Electronics,Tier 2,39110.0
+C1485,39,Male,45.2,19,1.2,955,Groceries,Tier 2,13752.0
+C1486,37,Male,135.2,74,4.6,6094,Home & Kitchen,Tier 2,336389.0
+C1487,24,Male,37.1,92,2.9,1471,Beauty,Tier 1,51191.0
+C1488,44,Female,52.9,15,1.6,998,Groceries,Tier 1,19162.0
+C1489,23,Male,38.3,92,3.3,1449,Home & Kitchen,Tier 1,57380.0
+C1490,43,Female,99.9,80,1.5,5678,Fashion,Tier 2,102204.0
+C1491,30,Male,52.6,45,1.3,660,Groceries,Tier 1,10296.0
+C1492,29,Female,106.2,34,1.0,2324,Home & Kitchen,Tier 1,27888.0
+C1493,43,Male,111.3,88,3.6,8115,Home & Kitchen,Tier 2,350568.0
+C1494,48,Male,136.1,66,1.4,6689,Beauty,Tier 2,112375.0
+C1495,31,Female,37.5,37,1.5,1417,Groceries,Tier 1,25506.0
+C1496,55,Male,124.6,23,1.0,1620,Electronics,Tier 3,19440.0
+C1497,19,Male,40.1,73,4.1,962,Fashion,Tier 3,47330.0
+C1498,37,Male,42.1,7,0.1,795,Fashion,Tier 1,954.0
+C1499,41,Male,108.2,77,3.4,7066,Home & Kitchen,Tier 2,288293.0
+C1500,20,Female,44.5,80,3.6,1189,Beauty,Tier 3,51365.0
